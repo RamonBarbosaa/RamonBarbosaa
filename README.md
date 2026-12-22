@@ -24,3 +24,34 @@ My background combines **data analysis** and **web development**: I build system
 
 - LinkedIn: [ramon-barbosa](https://www.linkedin.com/in/ramon-barbosa-97b89825b)
 - GitHub: [@RamonBarbosaa](https://github.com/RamonBarbosaa)
+
+---
+
+## Versão em português
+
+# Olá, eu sou Ramon Barbosa 👋
+
+Sou **desenvolvedor Python/Django focado em dados**, moro no Brasil (UTC-3) e estou aberto a vagas remotas com equipes dos Estados Unidos e da Europa.
+
+Minha experiência combina **análise de dados** e **desenvolvimento web**: construo sistemas que transformam dados brutos em decisões — dashboards, ferramentas de gestão e APIs — usando Python, Django, SQL e JavaScript.
+
+### Projetos em destaque
+
+- **[Geospatial Analytics Dashboard](https://github.com/RamonBarbosaa/geospatial-analytics-dashboard)** — dashboard full-stack com dados sintéticos: API em Django Ninja, React, mapas com Leaflet e gráficos com Recharts, com comandos de seed e testes da API.
+- **[Django POS System](https://github.com/RamonBarbosaa/django-pos-system)** — sistema de ponto de venda e estoque para pequenas lojas de informática: fluxo de venda autenticado, controle de estoque, resumo de vendas e testes.
+- **[Landing page de portfólio](https://ramonbarbosaa.github.io/Landing_page_portfolio/)** — demonstração front-end no ar, feita com HTML, CSS e JavaScript.
+
+### Tecnologias
+
+`Python` · `Django` · `Django Ninja` · `SQL` · `JavaScript` · `React` · `HTML/CSS` · `Git/GitHub`
+
+### Atualmente
+
+- Aprofundando Python/Django com estudos noturnos e projetos de portfólio
+- Melhorando meu inglês para trabalho remoto internacional
+- Interessado em vagas de backend, dados e full-stack
+
+### Contato
+
+- LinkedIn: [ramon-barbosa](https://www.linkedin.com/in/ramon-barbosa-97b89825b)
+- GitHub: [@RamonBarbosaa](https://github.com/RamonBarbosaa)
